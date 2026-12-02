@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cartube</string>
+    <string name="share_label">Mở trên xe (Cartube)</string>
+    <string name="parked_warning">Chỉ xem video khi xe đã đỗ.</string>
+    <string name="search_hint">Tìm trên YouTube</string>
+    <string name="clipboard_empty">Không đọc được link YouTube. Hãy dùng nút Chia sẻ trong app YouTube và chọn Cartube.</string>
+    <string name="hint_email">Nhập email hoặc số điện thoại</string>
+    <string name="hint_password">Nhập mật khẩu (chữ hiện trên màn hình)</string>
+    <string name="hint_text">Nhập nội dung</string>
+    <string name="button_back">Quay lại</string>
+    <string name="button_home">Trang chủ</string>
+    <string name="button_search">Tìm kiếm</string>
+    <string name="button_play_pause">Phát hoặc dừng</string>
+    <string name="button_paste">Dán link</string>
+    <string name="button_hide">Ẩn nút</string>
+    <string name="button_library">Thư viện</string>
+    <string name="library_title">Thư viện của bạn</string>
+    <string name="library_subscriptions">Kênh đã đăng ký</string>
+    <string name="library_playlists">Danh sách phát của bạn</string>
+    <string name="library_liked">Video đã thích</string>
+    <string name="library_more">Xem thêm…</string>
+    <string name="library_empty">Chưa có mục nào.</string>
+    <string name="library_connect_first">Hãy mở app Cartube trên điện thoại và bấm Đăng nhập Google.</string>
+    <string name="library_failed">Không tải được danh sách (%1$s).</string>
+    <string name="account_title">Tài khoản Google</string>
+    <string name="account_connect">Đăng nhập Google</string>
+    <string name="account_disconnect">Ngắt kết nối</string>
+    <string name="account_connected">Đã kết nối. Trên xe, bấm nút Thư viện trên thanh điều hướng.</string>
+    <string name="account_not_connected">Đăng nhập để xem kênh đăng ký, danh sách phát và video đã thích trên xe. App chỉ xin quyền đọc; video vẫn phát ở chế độ chưa đăng nhập.</string>
+    <string name="account_not_granted">Chưa được cấp quyền xem YouTube.</string>
+    <string name="account_failed">Đăng nhập không thành công (mã %1$d). Kiểm tra mã OAuth trên Google Cloud.</string>
+    <string name="account_revoke_by_hand">Đã ngắt trong app. Để thu hồi quyền, mở myaccount.google.com/permissions.</string>
+    <string name="share_sent">Đã gửi lên màn hình xe.</string>
+    <string name="share_queued">Video sẽ mở khi bạn bật Cartube trên xe.</string>
+    <string name="share_invalid">Đây không phải link YouTube.</string>
+    <string name="setting_adblock">Chặn quảng cáo</string>
+    <string name="setting_sponsorblock">Bỏ qua đoạn tài trợ (SponsorBlock)</string>
+    <string name="setting_fill_screen">Video phủ kín màn hình</string>
+    <string name="setting_saver">Đỡ nóng máy (video nhẹ hơn, tối đa 30 hình/giây)</string>
+    <string name="setting_layout">Giao diện YouTube trên xe</string>
+    <string name="layout_desktop">Máy tính (đầy đủ nút và danh sách)</string>
+    <string name="layout_mobile">Di động (chữ to, nhẹ máy hơn)</string>
+    <string name="setting_tablet">Chế độ máy tính bảng</string>
+    <string name="settings_help">Mở Cartube trên màn hình xe qua Android Auto. Để mở một video, bấm Chia sẻ trong app YouTube rồi chọn “Mở trên xe (Cartube)”.</string>
+</resources>
